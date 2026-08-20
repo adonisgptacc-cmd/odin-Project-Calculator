@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A responsive, keyboard-friendly calculator." />
+    <title>Calculator — The Odin Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">The Odin Project · Foundations</p>
+        <h1 id="page-title">CALCULATE<br /><span>WITHOUT</span><br />THE CLUTTER.</h1>
+        <p class="intro-copy">
+          A precise little number machine. Use the buttons, or keep your hands on the keyboard.
+        </p>
+        <div class="keyboard-hint" aria-label="Keyboard shortcuts">
+          <span><kbd>0–9</kbd> Numbers</span>
+          <span><kbd>Enter</kbd> Equals</span>
+          <span><kbd>Esc</kbd> Clear</span>
+        </div>
+      </section>
+
+      <section class="calculator" data-calculator data-error="false" aria-label="Calculator">
+        <div class="calculator-topline">
+          <span>ODN–01</span>
+          <span class="status-dot">ONLINE</span>
+        </div>
+
+        <div class="display-panel" role="status" aria-live="polite" aria-atomic="true">
+          <div class="expression" data-expression>Ready</div>
+          <output class="display" data-display aria-label="Calculator display">0</output>
+        </div>
+
+        <div class="keypad" aria-label="Calculator keypad">
+          <button class="key key--utility key--wide" type="button" data-action="clear" aria-label="Clear">AC</button>
+          <button class="key key--utility" type="button" data-action="backspace" aria-label="Backspace">DEL</button>
+          <button class="key key--operator" type="button" data-action="operator" data-value="/" aria-label="Divide">÷</button>
+
+          <button class="key" type="button" data-action="digit" data-value="7">7</button>
+          <button class="key" type="button" data-action="digit" data-value="8">8</button>
+          <button class="key" type="button" data-action="digit" data-value="9">9</button>
+          <button class="key key--operator" type="button" data-action="operator" data-value="*" aria-label="Multiply">×</button>
+
+          <button class="key" type="button" data-action="digit" data-value="4">4</button>
+          <button class="key" type="button" data-action="digit" data-value="5">5</button>
+          <button class="key" type="button" data-action="digit" data-value="6">6</button>
+          <button class="key key--operator" type="button" data-action="operator" data-value="-" aria-label="Subtract">−</button>
+
+          <button class="key" type="button" data-action="digit" data-value="1">1</button>
+          <button class="key" type="button" data-action="digit" data-value="2">2</button>
+          <button class="key" type="button" data-action="digit" data-value="3">3</button>
+          <button class="key key--operator" type="button" data-action="operator" data-value="+" aria-label="Add">+</button>
+
+          <button class="key key--zero" type="button" data-action="digit" data-value="0">0</button>
+          <button class="key" type="button" data-action="decimal" aria-label="Decimal">.</button>
+          <button class="key key--equals" type="button" data-action="equals" aria-label="Equals">=</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
